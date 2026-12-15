@@ -1,6 +1,6 @@
 ﻿namespace Aspnet_Core_Practice.firstTask;
 
-public class DataTypesTask
+public class DataTypesAndLogicalOperatorsTasks
 {
 
     public void CrunchTwoNumbers()

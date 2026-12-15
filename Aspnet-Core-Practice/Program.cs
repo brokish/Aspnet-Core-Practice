@@ -1,13 +1,13 @@
 using Aspnet_Core_Practice.firstTask;
 
-DataTypesTask dataTypeTasks = new DataTypesTask();
+DataTypesAndLogicalOperatorsTasks dataTypeAndLogicalOperatorsTaskses = new DataTypesAndLogicalOperatorsTasks();
 
-// dataTypeTasks.StudentGrade();
-// dataTypeTasks.ParityVerdict();
-// dataTypeTasks.AgeGateCheck();
-// dataTypeTasks.LargestNumber();
-// dataTypeTasks.StudentGrade();
-// dataTypeTasks.DiscountSystem();
-// dataTypeTasks.WeekDays();
-dataTypeTasks.BankSystem();
-// dataTypeTasks.CinemaTicketSystem();
+// dataTypeAndLogicalOperatorsTaskses.StudentGrade();
+// dataTypeAndLogicalOperatorsTaskses.ParityVerdict();
+// dataTypeAndLogicalOperatorsTaskses.AgeGateCheck();
+// dataTypeAndLogicalOperatorsTaskses.LargestNumber();
+// dataTypeAndLogicalOperatorsTaskses.StudentGrade();
+// dataTypeAndLogicalOperatorsTaskses.DiscountSystem();
+// dataTypeAndLogicalOperatorsTaskses.WeekDays();
+dataTypeAndLogicalOperatorsTaskses.BankSystem();
+// dataTypeAndLogicalOperatorsTaskses.CinemaTicketSystem();
