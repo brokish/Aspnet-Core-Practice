@@ -1,5 +1,13 @@
 using Aspnet_Core_Practice.firstTask;
 
-DataTypesTask dataT = new DataTypesTask();
+DataTypesTask dataTypeTasks = new DataTypesTask();
 
-dataT.StudentGrade();
+dataTypeTasks.StudentGrade();
+// dataTypeTasks.ParityVerdict();
+// dataTypeTasks.AgeGateCheck();
+// dataTypeTasks.LargestNumber();
+// dataTypeTasks.StudentGrade();
+// dataTypeTasks.DiscountSystem();
+// dataTypeTasks.WeekDays();
+// dataTypeTasks.BankSystem();
+// dataTypeTasks.CinemaTicketSystem();
