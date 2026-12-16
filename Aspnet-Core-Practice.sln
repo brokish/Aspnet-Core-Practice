@@ -2,6 +2,8 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aspnet-Core-Practice", "Aspnet-Core-Practice\Aspnet-Core-Practice.csproj", "{4DD12C15-DB44-41C6-8CE6-5E092A055C0B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson3-Assigments", "Lesson3-Assigments\Lesson3-Assigments.csproj", "{301C00C6-40A3-4C90-AEF0-7996C4A167BB}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +14,9 @@ Global
 		{4DD12C15-DB44-41C6-8CE6-5E092A055C0B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4DD12C15-DB44-41C6-8CE6-5E092A055C0B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4DD12C15-DB44-41C6-8CE6-5E092A055C0B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
