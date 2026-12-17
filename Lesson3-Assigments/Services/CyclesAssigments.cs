@@ -63,4 +63,25 @@ public class CyclesAssigments
 
     }
 
+    public void AuthSystem()
+    {
+        Console.Write("Enter password: ");
+        string correctPassword = "admin123";
+        
+        string password = Console.ReadLine() ?? throw new InvalidOperationException("Input is required.");
+
+        while (password != correctPassword)
+        {
+            Console.Write("Enter correct password: ");
+            if (Console.ReadLine() == correctPassword)
+            {
+                Console.WriteLine("welcome to system");
+                break;
+            }
+        }
+        
+        
+        
+    }
+
 }

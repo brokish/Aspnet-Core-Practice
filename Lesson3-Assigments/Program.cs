@@ -8,4 +8,5 @@ CyclesAssigments cyclesAssigments = new CyclesAssigments();
 
 
 // cyclesAssigments.SumNumbersFromOneToN();
-cyclesAssigments.StudentList();
+// cyclesAssigments.StudentList();
+cyclesAssigments.AuthSystem();
