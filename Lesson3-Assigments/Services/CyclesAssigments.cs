@@ -40,4 +40,27 @@ public class CyclesAssigments
         Console.WriteLine(sum);
     }
 
+    public void StudentList()
+    {
+        string[] students = { "John", "Alice", "Bob", "Eve", "Charlie" };
+        
+        foreach(string student in students)
+        {
+            Console.WriteLine(student);
+            
+           
+        };
+        Console.WriteLine(students.Length + " სტუდენტია ლისტში");
+
+        foreach (string student in students)
+        {
+            if(student.Length > 4)
+            {
+                Console.WriteLine(student + " 4 ზე მეტი სიმბოლოს მქონე სტუდენტი");
+            }
+        }
+
+
+    }
+
 }
