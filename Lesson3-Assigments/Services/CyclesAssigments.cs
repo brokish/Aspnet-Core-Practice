@@ -79,9 +79,7 @@ public class CyclesAssigments
                 break;
             }
         }
-        
-        
-        
     }
+    
 
 }
