@@ -128,14 +128,18 @@ public class CyclesAssigments
         Console.Write("Enter number of rows: ");
         int rows = int.Parse(Console.ReadLine());
 
-        for (int i = 1; i <= rows; i++)
+        int i = 1;
+        do
         {
-            for (int j = 1; j <= i; j++)
+            int j = 1;
+            do
             {
                 Console.Write("*");
-            }
+                j++;
+            } while (j <= i);
             Console.WriteLine();
-        }
+            i++;
+        } while (i <= rows);
     }
 
     public void MultiplicationTable()
@@ -143,14 +147,18 @@ public class CyclesAssigments
         Console.Write("Enter max number: ");
         int max = int.Parse(Console.ReadLine());
 
-        for (int i = 1; i <= max; i++)
+        int i = 1;
+        do
         {
-            for (int j = 1; j <= max; j++)
+            int j = 1;
+            do
             {
                 Console.Write((i * j) + "\t");
-            }
+                j++;
+            } while (j <= max);
             Console.WriteLine();
-        }
+            i++;
+        } while (i <= max);
     }
 
 }

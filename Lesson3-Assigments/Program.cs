@@ -6,12 +6,31 @@ Console.InputEncoding = Encoding.UTF8;
 
 CyclesAssigments cyclesAssigments = new CyclesAssigments();
 NumberGame numberGame = new NumberGame();
+StudentApplication studentApplication = new StudentApplication();
 
+//Task 1-2
 // cyclesAssigments.SumNumbersFromOneToN();
+
+//Task 3
 // cyclesAssigments.StudentList();
+
+//Task 4
 // cyclesAssigments.AuthSystem();
+
+//Task 5
 // numberGame.Play();
+
+//Task 6
 // cyclesAssigments.ArithmeticOperator();
+
+//Task 7
 // numberGame.ArrayElementsTask();
+
+//Task 8
 // cyclesAssigments.StarTriangle();
+
+//Task 9
 // cyclesAssigments.MultiplicationTable();
+
+//task10
+studentApplication.StudentProgramRunner();
