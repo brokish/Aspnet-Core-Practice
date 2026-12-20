@@ -123,4 +123,34 @@ public class CyclesAssigments
         }
     }
 
+    public void StarTriangle()
+    {
+        Console.Write("Enter number of rows: ");
+        int rows = int.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= rows; i++)
+        {
+            for (int j = 1; j <= i; j++)
+            {
+                Console.Write("*");
+            }
+            Console.WriteLine();
+        }
+    }
+
+    public void MultiplicationTable()
+    {
+        Console.Write("Enter max number: ");
+        int max = int.Parse(Console.ReadLine());
+
+        for (int i = 1; i <= max; i++)
+        {
+            for (int j = 1; j <= max; j++)
+            {
+                Console.Write((i * j) + "\t");
+            }
+            Console.WriteLine();
+        }
+    }
+
 }

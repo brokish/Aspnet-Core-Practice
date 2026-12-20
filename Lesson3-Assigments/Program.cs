@@ -13,3 +13,5 @@ NumberGame numberGame = new NumberGame();
 // numberGame.Play();
 // cyclesAssigments.ArithmeticOperator();
 // numberGame.ArrayElementsTask();
+// cyclesAssigments.StarTriangle();
+// cyclesAssigments.MultiplicationTable();
