@@ -12,3 +12,4 @@ NumberGame numberGame = new NumberGame();
 // cyclesAssigments.AuthSystem();
 // numberGame.Play();
 // cyclesAssigments.ArithmeticOperator();
+// numberGame.ArrayElementsTask();
