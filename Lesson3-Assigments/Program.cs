@@ -11,3 +11,4 @@ NumberGame numberGame = new NumberGame();
 // cyclesAssigments.StudentList();
 // cyclesAssigments.AuthSystem();
 // numberGame.Play();
+// cyclesAssigments.ArithmeticOperator();

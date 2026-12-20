@@ -1,4 +1,4 @@
-﻿namespace Lesson3_Assigments.Services;
+namespace Lesson3_Assigments.Services;
 
 public class CyclesAssigments
 {
@@ -80,6 +80,47 @@ public class CyclesAssigments
             }
         }
     }
-    
+
+    public void ArithmeticOperator()
+    {
+        try
+        {
+            Console.Write("Enter first number: ");
+            decimal firstNumber = int.Parse(Console.ReadLine() ?? "");
+
+            Console.Write("Enter second number: ");
+            decimal secondNumber = int.Parse(Console.ReadLine() ?? "");
+
+            Console.Write("Choose operation (+, -, *, /): ");
+            string? operation = Console.ReadLine()?.Trim();
+
+            switch (operation)
+            {
+                case "+":
+                    Console.WriteLine(firstNumber + secondNumber);
+                    break;
+                case "-":
+                    Console.WriteLine(firstNumber - secondNumber);
+                    break;
+                case "*":
+                    Console.WriteLine(firstNumber * secondNumber);
+                    break;
+                case "/":
+                    Console.WriteLine(firstNumber / secondNumber);
+                    break;
+                default:
+                    Console.WriteLine("Invalid operation");
+                    break;
+            }
+        }
+        catch (FormatException)
+        {
+            Console.WriteLine("please enter a valid number.");
+        }
+        catch (DivideByZeroException)
+        {
+            Console.WriteLine("Cannot divide by zero.");
+        }
+    }
 
 }
