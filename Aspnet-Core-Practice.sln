@@ -4,6 +4,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Aspnet-Core-Practice", "Asp
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson3-Assigments", "Lesson3-Assigments\Lesson3-Assigments.csproj", "{301C00C6-40A3-4C90-AEF0-7996C4A167BB}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson4-Assigments", "Lesson4-Assigments\Lesson4-Assigments.csproj", "{1D20A0EA-3223-4C21-A107-D3E2361E736B}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -18,5 +20,9 @@ Global
 		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{301C00C6-40A3-4C90-AEF0-7996C4A167BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
