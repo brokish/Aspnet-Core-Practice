@@ -33,4 +33,15 @@ StudentApplication studentApplication = new StudentApplication();
 // cyclesAssigments.MultiplicationTable();
 
 //task10
-studentApplication.StudentProgramRunner();
+// studentApplication.StudentProgramRunner();
+Random rnd = new Random();
+
+
+int[] numberMassive = new int[10];
+
+for (int i = 0; i < numberMassive.Length; i++)
+{
+    numberMassive[i] = rnd.Next(1, 100);
+    Console.WriteLine(numberMassive[i]);
+}
+
