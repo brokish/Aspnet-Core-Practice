@@ -6,6 +6,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson3-Assigments", "Lesso
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lesson4-Assigments", "Lesson4-Assigments\Lesson4-Assigments.csproj", "{1D20A0EA-3223-4C21-A107-D3E2361E736B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Bank-app", "Bank-app\Bank-app.csproj", "{B07317BD-5223-4938-A2A2-EDC8F84EDA6E}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -24,5 +26,9 @@ Global
 		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1D20A0EA-3223-4C21-A107-D3E2361E736B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B07317BD-5223-4938-A2A2-EDC8F84EDA6E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B07317BD-5223-4938-A2A2-EDC8F84EDA6E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B07317BD-5223-4938-A2A2-EDC8F84EDA6E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B07317BD-5223-4938-A2A2-EDC8F84EDA6E}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
